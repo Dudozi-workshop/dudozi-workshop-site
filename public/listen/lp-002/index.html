@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fly Me to the Moon · 두도지 공방</title>
+<meta name="description" content="두도지 공방 미니 LP-002의 재킷을 열고, Fly Me to the Moon의 이야기와 공식 음원을 만나보세요.">
+<style>
+:root{color-scheme:dark;--bg:#101219;--ink:#f4e7d0;--soft:#c4b098;--copper:#f1a76e;--line:#5b483d;--paper:#f2d5af}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 66% 27%,#272021 0%,var(--bg) 56%);color:var(--ink);font:16px/1.65 system-ui,"Malgun Gothic",sans-serif}
+button,a{-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--copper);outline-offset:5px}
+header,main,footer{width:min(100% - 40px,1000px);margin-inline:auto}
+header{display:flex;justify-content:space-between;align-items:center;min-height:66px;border-bottom:1px solid var(--line)}
+.wordmark{font:700 14px/1 Georgia,serif;letter-spacing:.16em}
+.lang{min-height:44px;padding:0 9px;border:0;background:transparent;color:var(--soft);font-size:13px}
+.hero{min-height:min(680px,calc(100svh - 120px));display:grid;grid-template-columns:1.24fr .76fr;align-items:center;gap:clamp(20px,5vw,64px);padding:48px 0}
+.art{width:100%;padding:22px 18% 16px 2%;border:0;background:none;display:block;text-align:left}
+.stack{display:block;position:relative;width:100%;aspect-ratio:1;isolation:isolate}
+.sleeve,.disc{position:absolute;inset:0;width:100%;height:100%;display:block}
+.sleeve{z-index:1;object-fit:cover;border:1px solid #7e624966;border-radius:3px;box-shadow:0 22px 45px #0009;transition:transform 680ms cubic-bezier(.25,.7,.25,1)}
+.disc{display:grid;place-items:center;inset:2%;width:96%;height:96%;border-radius:50%;padding:32%;transform:translateX(0);transition:transform 760ms cubic-bezier(.25,.7,.25,1);background:#141418;box-shadow:0 13px 29px #0008}
+.grooves{position:absolute;inset:0;border-radius:50%;border:1px solid #55493e;background:conic-gradient(from 27deg,#08090c00,#ffffff18 12%,#0000 32%,#0000 53%,#efba9324 68%,#0000 83%),repeating-radial-gradient(circle,#222126 0 2px,#15151a 3px 5px)}
+.label{position:absolute;width:34%;aspect-ratio:1;border-radius:50%;object-fit:cover;border:1px solid #a46039}
+.spindle{position:absolute;width:3.6%;aspect-ratio:1;border-radius:50%;background:#0e1016;border:1px solid #6b4e41}
+.art[aria-expanded="true"] .sleeve{transform:translateX(-4%) rotate(-2deg)}
+.art[aria-expanded="true"] .disc{transform:translateX(24%)}
+.art[aria-expanded="true"] .grooves{animation:spin 21s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+.art-caption{display:block;text-align:center;margin:19px -18% 0 0;color:var(--soft);font-size:13px;letter-spacing:.025em}
+.index{margin:0 0 15px;font:600 12px/1.4 system-ui;letter-spacing:.18em;color:var(--copper)}
+h1{font:500 clamp(42px,6.05vw,82px)/.96 Georgia,serif;letter-spacing:-.045em;margin:0 0 17px}
+.artist{color:var(--soft);margin:0 0 22px;font-size:15px}
+.primary{display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:48px;padding:9px 19px;border:1px solid var(--paper);border-radius:3px;background:var(--paper);color:#231c1b;text-decoration:none;font-weight:700;font-size:14px}
+.primary:hover{background:#ffe3bd}
+.nudge{color:var(--copper);margin:0;font-size:14px}
+.details{border-top:1px solid var(--line);padding:50px 0 70px}
+.notes{display:grid;grid-template-columns:1fr minmax(150px,270px);gap:clamp(24px,7vw,95px);align-items:start}
+h2{font:500 clamp(27px,4vw,45px)/1.19 Georgia,"Malgun Gothic",serif;letter-spacing:-.038em;margin:0 0 21px}
+.notes p{max-width:42ch}
+.notes img{width:100%;display:block;border:1px solid var(--line);border-radius:3px}
+.notes figure{margin:0}
+figcaption,.alternate,footer{color:var(--soft);font-size:13px}
+figcaption{margin-top:9px}
+dl{margin:23px 0 14px;border-top:1px solid var(--line);max-width:510px}
+dl div{display:grid;grid-template-columns:110px 1fr;gap:8px;border-bottom:1px solid var(--line);padding:10px 0}
+dt{color:var(--soft)}
+dd{margin:0}
+.alternate{text-underline-offset:4px}
+footer{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:20px 0 27px}
+[hidden]{display:none!important}
+@media(max-width:660px){
+ header,main,footer{width:calc(100% - 40px)}
+ header{min-height:54px}
+ .hero{display:block;min-height:0;padding:22px 0 34px}
+ .art{width:min(100%,390px);margin:auto;padding:8px 18% 7px 3%}
+ .art-caption{margin-top:14px}
+ .intro{margin-top:11px}
+ .index{margin-bottom:9px}
+ h1{font-size:clamp(34px,10vw,49px);margin-bottom:12px}
+ h1 br{display:none}
+ .artist{margin-bottom:16px}
+ .details{padding:29px 0 40px}
+ .notes{grid-template-columns:1fr;gap:27px}
+ .notes figure{width:min(100%,270px)}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><span class="wordmark">DUDOZI RECORDS</span><button class="lang" id="language" hidden type="button" lang="en" aria-label="Read in English">EN</button></header>
+<main>
+<section class="hero" aria-labelledby="title">
+<button type="button" class="art" id="jacket" hidden aria-expanded="false" aria-controls="listen notes">
+ <span class="stack">
+  <span class="disc" aria-hidden="true"><span class="grooves"></span><img class="label" src="/listen/lp-002/card.webp" alt=""><span class="spindle"></span></span>
+  <img class="sleeve" src="/listen/lp-002/jacket.webp" alt="">
+ </span>
+ <span class="art-caption" id="jacket-label">재킷 열기</span>
+</button>
+<div class="intro">
+ <p class="index">LP-002</p>
+ <h1 id="title">Fly Me to<br> the Moon</h1>
+ <p class="artist">Frank Sinatra with Count Basie and His Orchestra</p>
+ <p class="nudge" id="teaser" hidden>달까지 가는 표 한 장.</p>
+ <div id="listen"><a class="primary" href="/go/lp-002" target="_blank" rel="noopener noreferrer"><span data-copy="listen">YouTube에서 공식 음원 듣기</span></a></div>
+</div>
+</section>
+<section class="details" id="notes" aria-labelledby="story-title">
+ <div class="notes">
+  <div>
+   <h2 id="story-title" data-copy="storyTitle">달까지 가는 표 한 장</h2>
+   <p data-copy="story">재킷 속 티켓은 두도지 공방이 이 곡을 위해 그린 승차권이에요. 오렌지색 달을 향해 이어지는 궤적에, 목소리 뒤를 따라오는 브라스의 경쾌함을 담았어요.</p>
+   <dl>
+    <div><dt data-copy="writer">작사·작곡</dt><dd>Bart Howard</dd></div>
+    <div><dt data-copy="conductor">지휘</dt><dd>Quincy Jones</dd></div>
+   </dl>
+   <a class="alternate" href="/go/lp-002/alternate" target="_blank" rel="noopener noreferrer" data-copy="alternate">다른 감상 링크</a>
+  </div>
+  <figure><img src="/listen/lp-002/card.webp" alt="오렌지색 보름달을 담은 LP-002 감상 카드" id="card-art"><figcaption data-copy="card">LP-002 감상 카드</figcaption></figure>
+ </div>
+</section>
+</main>
+<footer><span data-copy="brand">두도지 공방</span><span>Little Records</span></footer>
+<script>
+const english = {
+  listen: 'Listen on YouTube', storyTitle: 'One ticket to the Moon',
+  story: 'We drew the ticket on the sleeve for this song. Its trail curves toward an orange moon, carrying the bounce of the brass behind Sinatra’s voice.',
+  writer: 'Words & music', conductor: 'Conductor',
+  alternate: 'Alternate listening link', card: 'LP-002 listening card', brand: 'Dudozi Studio'
+};
+const labels = {
+  ko: {open:'재킷 열기', close:'재킷 닫기', teaser:'달까지 가는 표 한 장.', cardAlt:'오렌지색 보름달을 담은 LP-002 감상 카드'},
+  en: {open:'Open the sleeve', close:'Close the sleeve', teaser:'One ticket to the Moon.', cardAlt:'LP-002 listening card with an orange full moon'}
+};
+const jacket = document.getElementById('jacket');
+const jacketLabel = document.getElementById('jacket-label');
+const language = document.getElementById('language');
+const localText = [...document.querySelectorAll('[data-copy]')].map(node => ({node, ko:node.textContent}));
+let open = false;
+let lang = 'ko';
+function update() {
+  document.documentElement.lang = lang;
+  document.getElementById('listen').hidden = !open;
+  document.getElementById('notes').hidden = !open;
+  document.getElementById('teaser').hidden = open;
+  document.getElementById('teaser').textContent = labels[lang].teaser;
+  document.getElementById('card-art').alt = labels[lang].cardAlt;
+  jacket.setAttribute('aria-expanded', String(open));
+  jacketLabel.textContent = open ? labels[lang].close : labels[lang].open;
+  localText.forEach(({node, ko}) => { node.textContent = lang === 'ko' ? ko : english[node.dataset.copy]; });
+  language.textContent = lang === 'ko' ? 'EN' : '한국어';
+  language.lang = lang === 'ko' ? 'en' : 'ko';
+  language.setAttribute('aria-label', lang === 'ko' ? 'Read in English' : '한국어로 보기');
+}
+jacket.addEventListener('click', () => { open = !open; update(); });
+language.addEventListener('click', () => { lang = lang === 'ko' ? 'en' : 'ko'; update(); });
+update();
+jacket.hidden = false;
+language.hidden = false;
+</script>
+</body>
+</html>

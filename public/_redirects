@@ -1,0 +1,3 @@
+# Listening destinations. Keep these public paths after any video replacement.
+/go/lp-002 https://www.youtube.com/watch?v=JYuyWrkwpok 302
+/go/lp-002/alternate https://www.youtube.com/watch?v=vqvqMm-Dt6c 302
